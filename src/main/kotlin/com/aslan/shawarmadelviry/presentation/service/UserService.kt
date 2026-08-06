@@ -10,5 +10,5 @@ import org.springframework.stereotype.Service
 
 @Service
 class UserService(
-    @Qualifier("URwNPJT") private val orderRepo: UserRepo
-) : UserInterractor(orderRepo)
+    @Qualifier("UserRepoAdapter_PageSortING") repo: UserRepo
+) : UserInterractor(repo)

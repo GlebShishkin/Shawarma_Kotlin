@@ -50,7 +50,9 @@ class OrderRepoImpl(
         //    ps.setLong(2, item!!.id)
         //    ps.addBatch()
         // }
-        val batchArgs = order.itemList!!.map { arrayOf(order.id!!, it!!.id) }
+//        val batchArgs = order.itemList!!.map { arrayOf(order.id, it!!.id) } - не компилирует, т.е. IOrder.Long?
+        val batchArgs = order.itemList!!.map { arrayOf(order.id!!, it.id!!) }
+
 
         jdbcTemplate.batchUpdate(sqlOrderMenuitems, batchArgs)
 
