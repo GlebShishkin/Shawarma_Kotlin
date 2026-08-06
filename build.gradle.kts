@@ -31,6 +31,7 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-thymeleaf")
 	implementation("org.springframework.boot:spring-boot-starter-validation")
 	implementation("org.springframework.boot:spring-boot-starter-jdbc")
+	implementation("org.springframework.boot:spring-boot-starter-data-jdbc")
 	implementation("org.springframework.security:spring-security-crypto:7.1.0-M3")
 	implementation("io.github.microutils:kotlin-logging:3.0.5")
 	implementation("org.postgresql:postgresql:42.7.5")
